@@ -743,7 +743,106 @@ html>body{padding:0}</style>
     <div class="issue"><span aria-hidden="true"></span><b id="issueText">VOL. 01 · 普通版</b></div>
     <div class="observer-wrap" id="observerWrap">
       <button class="observer" id="observer" type="button" aria-label="可疑的小黑点" aria-expanded="false"><span aria-hidden="true"></span></button>
-      <span class="watch-note" id="watchNote" role="status">别管我。…2440 tokens truncated… 17 / 55%); font-family: Georgia, serif; font-size: 10px; font-style: italic; }
+      <span class="watch-note" id="watchNote" role="status">别管我。继续答题。</span>
+    </div>
+  </header>
+
+  <section id="surveyView">
+    <h1 class="cover-title" id="coverTitle" data-copy="一个普通的小调查"><span>一个普通的<br>小调查</span></h1>
+    <section class="survey-card" id="surveyCard" aria-labelledby="questionTitle">
+      <div class="tape" aria-hidden="true"></div>
+      <p class="question-number"><span id="eyebrow">QUESTION 01</span><i aria-hidden="true"></i></p>
+      <h2 class="question" id="questionTitle">今天过得怎么样？</h2>
+      <div class="choices" id="choices" role="group" aria-label="请选择一个答案"></div>
+      <p class="reassurance"><span aria-hidden="true">i</span><b id="reassurance">认真回答，系统不会判断你。</b></p>
+    </section>
+
+    <footer class="progress-block" id="progressBlock" aria-label="答题进度 1 / 8">
+      <div>
+        <span class="progress-label">SURVEY PROGRESS</span>
+        <div class="progress-track" aria-hidden="true"><span id="progressFill"></span></div>
+      </div>
+      <strong class="progress-count" id="progressCount">1 / 8</strong>
+    </footer>
+  </section>
+
+  <section class="ending" id="ending" aria-labelledby="endingTitle" hidden>
+    <div class="tape tape-ending" aria-hidden="true"></div>
+    <p class="ending-kicker">SURVEY COMPLETE · PROBABLY</p>
+    <h1 id="endingTitle">调查完成。</h1>
+    <p class="ending-lead">结论：你成功在这里浪费了几十秒，但至少这个页面很努力。</p>
+    <div class="result-slip"><span>附带发现</span><p id="resultText"></p></div>
+    <button class="restart" id="restart" type="button"><span>再让它演一遍</span><b aria-hidden="true">↻</b></button>
+    <p class="signature">本页面没有实际用途，只是某个人觉得你可能会喜欢。</p>
+  </section>
+
+  <span class="folio-mark" aria-hidden="true">turn the page, maybe</span>
+  <span class="page-corner" aria-hidden="true"></span>
+</div>
+
+<style>
+  #odd-survey-app {
+    --sun: #ffd928;
+    --sun-soft: #fff1a8;
+    --blue: #1547e8;
+    --blue-deep: #092da9;
+    --paper: #fffdf5;
+    --ink: #111111;
+    --muted: #65645f;
+    position: relative;
+    isolation: isolate;
+    width: 100%;
+    max-width: 430px;
+    min-height: 100svh;
+    margin: 0 auto;
+    overflow: hidden;
+    padding: max(22px, env(safe-area-inset-top)) 20px max(44px, env(safe-area-inset-bottom));
+    box-sizing: border-box;
+    background: linear-gradient(90deg, transparent 0 20px, rgb(17 17 17 / 8%) 20px 21px, transparent 21px), var(--sun);
+    color: var(--ink);
+    font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", system-ui, sans-serif;
+  }
+
+  #odd-survey-app *, #odd-survey-app *::before, #odd-survey-app *::after { box-sizing: border-box; }
+  #odd-survey-app button { font: inherit; }
+  #odd-survey-app .binding { position: absolute; inset: 0 auto 0 11px; width: 2px; opacity: .28; background: repeating-linear-gradient(to bottom, var(--ink) 0 4px, transparent 4px 11px); }
+  #odd-survey-app .topbar { position: relative; z-index: 8; display: flex; align-items: flex-start; justify-content: space-between; min-height: 32px; margin-bottom: 18px; }
+  #odd-survey-app .issue { display: inline-flex; align-items: center; gap: 8px; padding: 6px 9px 5px; border: 2px solid var(--ink); background: var(--paper); font-size: 11px; font-weight: 800; letter-spacing: .08em; line-height: 1; transform: rotate(-1.5deg); }
+  #odd-survey-app .issue > span { width: 7px; height: 7px; border-radius: 50%; background: var(--blue); }
+  #odd-survey-app .issue b { font-weight: 800; }
+  #odd-survey-app .observer-wrap { position: relative; width: 48px; height: 32px; }
+  #odd-survey-app .observer { position: absolute; top: 4px; right: 7px; width: 20px; height: 20px; padding: 0; border: 0; border-radius: 50%; background: transparent; cursor: pointer; touch-action: manipulation; transition: transform 420ms cubic-bezier(.2,.8,.2,1); }
+  #odd-survey-app .observer > span { position: absolute; inset: 4px; border-radius: 50%; background: var(--ink); box-shadow: 0 0 0 0 rgb(17 17 17 / 24%); animation: odd-notice 7s 2.6s infinite; }
+  #odd-survey-app .observer > span::after { content: ""; position: absolute; top: 3px; left: 2px; width: 2px; height: 2px; border-radius: 50%; background: var(--paper); }
+  #odd-survey-app .observer:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+  #odd-survey-app .watch-note { position: absolute; z-index: 20; top: 26px; right: -4px; width: 128px; padding: 9px 8px; border: 1.5px solid var(--ink); background: var(--sun-soft); box-shadow: 3px 3px 0 var(--ink); font-size: 10px; font-weight: 700; line-height: 1.45; text-align: center; transform: rotate(4deg) scale(.85); transform-origin: top right; opacity: 0; pointer-events: none; transition: opacity 180ms ease, transform 180ms ease; }
+  #odd-survey-app .observer-wrap.peek .watch-note { opacity: 1; transform: rotate(2deg) scale(1); }
+  #odd-survey-app .cover-title { position: relative; z-index: 2; max-width: 340px; margin: 0; font-size: clamp(37px, 10.6vw, 47px); font-weight: 950; line-height: 1.03; letter-spacing: -.075em; }
+  #odd-survey-app .cover-title span { position: relative; z-index: 2; padding-right: 6px; background: linear-gradient(transparent 69%, var(--paper) 69% 94%, transparent 94%); }
+  #odd-survey-app .cover-title::after { content: "?"; position: absolute; top: -9px; right: 7px; color: var(--blue); font-family: Georgia, serif; font-size: 34px; font-style: italic; font-weight: 900; transform: rotate(11deg); }
+  #odd-survey-app .survey-card, #odd-survey-app .ending { position: relative; z-index: 3; margin-top: 26px; padding: 24px 20px 21px; border: 2px solid var(--ink); background: var(--paper); box-shadow: 7px 8px 0 var(--ink); transition: transform 420ms cubic-bezier(.2,.8,.2,1), opacity 250ms ease; }
+  #odd-survey-app .survey-card.turning { transform: translateX(-112%) rotate(-4deg) !important; opacity: .2; }
+  #odd-survey-app .tape { position: absolute; z-index: 2; top: -12px; left: 28px; width: 61px; height: 22px; border-right: 1px solid rgb(17 17 17 / 22%); border-left: 1px solid rgb(17 17 17 / 22%); background: rgb(255 255 255 / 60%); transform: rotate(-3deg); }
+  #odd-survey-app .question-number { display: flex; align-items: center; gap: 8px; margin: 0 0 12px; color: var(--blue); font-size: 12px; font-weight: 900; letter-spacing: .12em; }
+  #odd-survey-app .question-number i { flex: 1; height: 2px; background: var(--blue); }
+  #odd-survey-app .question { min-height: 62px; margin: 0 0 20px; font-size: clamp(22px, 6.4vw, 27px); font-weight: 900; line-height: 1.24; letter-spacing: -.035em; }
+  #odd-survey-app .choices { display: grid; gap: 11px; }
+  #odd-survey-app .choice, #odd-survey-app .restart { position: relative; display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: 54px; padding: 0 15px 0 17px; border: 2px solid var(--ink); border-radius: 0; background: #fff; color: var(--ink); font-size: 16px; font-weight: 850; text-align: left; box-shadow: 3px 3px 0 var(--ink); cursor: pointer; touch-action: manipulation; transition: transform 110ms ease, box-shadow 110ms ease, background-color 110ms ease, color 110ms ease; }
+  #odd-survey-app .choice:nth-child(2) { transform: translateX(3px); }
+  #odd-survey-app .choice b, #odd-survey-app .restart b { display: grid; place-items: center; width: 27px; height: 27px; border-radius: 50%; background: var(--sun); color: var(--ink); font-size: 15px; transition: transform 160ms cubic-bezier(.2,.9,.3,1.4); }
+  #odd-survey-app .choice:hover, #odd-survey-app .choice:focus-visible, #odd-survey-app .restart:hover, #odd-survey-app .restart:focus-visible { outline: none; background: var(--blue); color: white; transform: translate(-2px, -2px); box-shadow: 5px 5px 0 var(--ink); }
+  #odd-survey-app .choice:hover b, #odd-survey-app .choice:focus-visible b, #odd-survey-app .choice.selected b, #odd-survey-app .restart:hover b { transform: rotate(45deg); }
+  #odd-survey-app .choice:active, #odd-survey-app .choice.selected { background: var(--blue); color: white; transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+  #odd-survey-app .choice:disabled { cursor: default; opacity: 1; }
+  #odd-survey-app .reassurance { display: flex; align-items: flex-start; gap: 7px; min-height: 32px; margin: 17px 2px 0; color: var(--muted); font-size: 11px; font-weight: 600; line-height: 1.45; }
+  #odd-survey-app .reassurance > span { flex: 0 0 auto; display: grid; place-items: center; width: 16px; height: 16px; margin-top: 1px; border: 1.5px solid currentColor; border-radius: 50%; font-family: Georgia, serif; font-size: 10px; font-weight: 800; }
+  #odd-survey-app .reassurance b { font-weight: 600; }
+  #odd-survey-app .progress-block { position: relative; z-index: 2; display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 16px; margin-top: 27px; }
+  #odd-survey-app .progress-label { display: block; margin-bottom: 8px; color: var(--blue-deep); font-size: 10px; font-weight: 900; letter-spacing: .15em; }
+  #odd-survey-app .progress-track { position: relative; height: 9px; overflow: hidden; border: 2px solid var(--ink); background: var(--paper); }
+  #odd-survey-app .progress-track span { display: block; width: 25%; height: 100%; background: var(--blue); transition: width 340ms ease; }
+  #odd-survey-app .progress-count { font-family: Georgia, serif; font-size: 25px; font-weight: 900; line-height: .8; letter-spacing: -.04em; }
+  #odd-survey-app .folio-mark { position: absolute; right: 20px; bottom: max(20px, env(safe-area-inset-bottom)); display: flex; align-items: center; gap: 6px; color: rgb(17 17 17 / 55%); font-family: Georgia, serif; font-size: 10px; font-style: italic; }
   #odd-survey-app .folio-mark::before { content: ""; width: 18px; border-top: 1px solid currentColor; }
   #odd-survey-app .page-corner { position: absolute; right: 0; bottom: 0; width: 48px; height: 48px; background: linear-gradient(135deg, var(--blue) 0 48%, var(--blue-deep) 49% 52%, var(--paper) 53%); filter: drop-shadow(-2px -2px 0 rgb(17 17 17 / 35%)); transform-origin: 100% 100%; animation: odd-page 9s 4s infinite; }
   #odd-survey-app.stage-2 .observer { transform: translate(-18px, 6px); }
@@ -1179,4 +1278,3 @@ html>body{padding:0}</style>
 
 </body>
 </html>
-
