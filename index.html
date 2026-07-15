@@ -4,19 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; style-src 'unsafe-inline' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Odd Survey Standalone</title>
-<style>:root{color-scheme:light dark;background:light-dark(rgb(255 255 255), rgb(24 24 24))}html,body{margin:0}body{box-sizing:border-box;padding:1rem;background:inherit}iframe{display:block;width:100%;max-width:736px;height:calc(100vh - 2rem);margin:0 auto;border:0}</style>
-</head>
-<body>
-<iframe sandbox="allow-scripts" referrerpolicy="no-referrer" title="Odd Survey Standalone" srcdoc="&lt;!doctype html&gt;
-&lt;html lang=&quot;en&quot;&gt;
-&lt;head&gt;
-&lt;meta charset=&quot;utf-8&quot;&gt;
-&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
-&lt;meta name=&quot;referrer&quot; content=&quot;no-referrer&quot;&gt;
-&lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;default-src &#x27;none&#x27;; script-src &#x27;unsafe-inline&#x27; &#x27;unsafe-eval&#x27; &#x27;wasm-unsafe-eval&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; style-src &#x27;unsafe-inline&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;&quot;&gt;
-&lt;title&gt;Odd Survey Standalone&lt;/title&gt;
-&lt;style&gt;:root {
+<style>:root {
   color-scheme: light dark;
   background-color: var(--background) !important;
 
@@ -54,9 +44,9 @@
   --viz-series-6: light-dark(rgb(58 185 177), rgb(90 203 194));
 
   /* Internal implementation variables; not part of the agent contract. */
-  --font-sans: -apple-system, system-ui, &quot;Segoe UI&quot;, sans-serif;
+  --font-sans: -apple-system, system-ui, "Segoe UI", sans-serif;
   --font-mono:
-    ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;,
+    ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono",
     monospace;
   --font-size-normal: max(11px, var(--font-size-base));
   --font-size-tooltip: calc(var(--font-size-base) - 1px);
@@ -76,7 +66,7 @@
   --radius-2xl: calc(var(--radius) * 1.6);
   --radius-full: 9999px;
   --shadow-sm: 0 1px 2px -1px rgb(0 0 0 / 8%);
-  --checkmark-image: url(&quot;data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 17 17&#x27;%3E%3Cpath d=&#x27;M12.8961 3.64101C13.1297 3.41418 13.4984 3.37523 13.7779 3.56581C14.0571 3.75635 14.1554 4.11331 14.0299 4.41347L13.9615 4.53847L7.71151 13.7045C7.59411 13.8767 7.4063 13.9877 7.19881 14.0072C6.99136 14.0267 6.78564 13.9533 6.63826 13.806L2.88826 10.056L2.79842 9.9457C2.6192 9.67407 2.64927 9.30496 2.88826 9.06581C3.12738 8.82669 3.49647 8.79676 3.76815 8.97597L3.8785 9.06581L7.03084 12.2182L12.8053 3.74941L12.8961 3.64101Z&#x27;/%3E%3C/svg%3E&quot;);
+  --checkmark-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 17 17'%3E%3Cpath d='M12.8961 3.64101C13.1297 3.41418 13.4984 3.37523 13.7779 3.56581C14.0571 3.75635 14.1554 4.11331 14.0299 4.41347L13.9615 4.53847L7.71151 13.7045C7.59411 13.8767 7.4063 13.9877 7.19881 14.0072C6.99136 14.0267 6.78564 13.9533 6.63826 13.806L2.88826 10.056L2.79842 9.9457C2.6192 9.67407 2.64927 9.30496 2.88826 9.06581C3.12738 8.82669 3.49647 8.79676 3.76815 8.97597L3.8785 9.06581L7.03084 12.2182L12.8053 3.74941L12.8961 3.64101Z'/%3E%3C/svg%3E");
 
   /* Legacy aliases; not part of the current agent contract. */
   --viz-bg: transparent;
@@ -94,11 +84,11 @@
   --color-border-secondary: var(--border);
 }
 
-:root[data-theme=&quot;light&quot;] {
+:root[data-theme="light"] {
   color-scheme: light;
 }
 
-:root[data-theme=&quot;dark&quot;] {
+:root[data-theme="dark"] {
   color-scheme: dark;
 }
 
@@ -106,7 +96,7 @@
   box-sizing: border-box;
 }
 
-html &gt; body {
+html > body {
   margin: 0;
   padding: 5px;
   color: var(--foreground);
@@ -202,7 +192,7 @@ code:not(pre code) {
   background: var(--card);
 }
 
-#widget &gt; :not(.card) {
+#widget > :not(.card) {
   width: 100% !important;
   max-width: none !important;
   margin: 0 !important;
@@ -305,7 +295,7 @@ small,
   gap: 8px;
 }
 
-.viz-controls &gt; .form-label {
+.viz-controls > .form-label {
   display: grid;
   min-width: min(100%, 260px);
   flex: 1 1 280px;
@@ -315,7 +305,7 @@ small,
   margin-bottom: 0;
 }
 
-.viz-controls &gt; .form-label &gt; :is(.form-control, .form-range, .form-select) {
+.viz-controls > .form-label > :is(.form-control, .form-range, .form-select) {
   grid-column: 1 / -1;
 }
 
@@ -430,13 +420,13 @@ a.btn {
   color: var(--muted-foreground);
 }
 
-.form-control[type=&quot;file&quot;] {
+.form-control[type="file"] {
   padding: 0;
   overflow: hidden;
   cursor: var(--cursor-interaction, pointer);
 }
 
-.form-control[type=&quot;file&quot;]::file-selector-button {
+.form-control[type="file"]::file-selector-button {
   min-height: 26px;
   margin-right: 8px;
   padding: 0 8px;
@@ -448,22 +438,22 @@ a.btn {
   font: inherit;
 }
 
-.form-control[type=&quot;file&quot;]:not(:disabled):hover::file-selector-button {
+.form-control[type="file"]:not(:disabled):hover::file-selector-button {
   background: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
 }
 
-.form-control-color[type=&quot;color&quot;] {
+.form-control-color[type="color"] {
   width: 40px;
   height: 28px;
   padding: 3px;
   cursor: var(--cursor-interaction, pointer);
 }
 
-.form-control-color[type=&quot;color&quot;]::-webkit-color-swatch-wrapper {
+.form-control-color[type="color"]::-webkit-color-swatch-wrapper {
   padding: 0;
 }
 
-.form-control-color[type=&quot;color&quot;]::-webkit-color-swatch {
+.form-control-color[type="color"]::-webkit-color-swatch {
   border: 0;
   border-radius: calc(var(--radius-lg) - 4px);
   corner-shape: superellipse(1.5);
@@ -543,7 +533,7 @@ textarea.form-control {
     box-shadow 150ms;
 }
 
-.form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;] {
+.form-check:not(.form-switch) .form-check-input[type="checkbox"] {
   border-color: var(--input);
   border-radius: var(--radius-sm);
   corner-shape: superellipse(1.5);
@@ -556,28 +546,28 @@ textarea.form-control {
   background-color: var(--card);
 }
 
-.form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;]:checked {
+.form-check:not(.form-switch) .form-check-input[type="checkbox"]:checked {
   border-color: var(--primary);
   background-color: var(--primary);
 }
 
 .form-check:not(.form-switch)
-  .form-check-input[type=&quot;checkbox&quot;]:checked::before {
+  .form-check-input[type="checkbox"]:checked::before {
   display: block;
   width: 100%;
   height: 100%;
   background: var(--primary-foreground);
-  content: &quot;&quot;;
+  content: "";
   mask: var(--checkmark-image) center / 12px 12px no-repeat;
 }
 
-.form-check-input[type=&quot;radio&quot;] {
+.form-check-input[type="radio"] {
   width: 14px;
   height: 14px;
   border-radius: var(--radius-full);
 }
 
-.form-check-input[type=&quot;radio&quot;]:checked {
+.form-check-input[type="radio"]:checked {
   border: 2px solid var(--primary);
   background:
     radial-gradient(circle, var(--primary-foreground) 0 2.5px, transparent 3px),
@@ -631,7 +621,7 @@ textarea.form-control {
   border-radius: var(--radius-full);
   background: light-dark(var(--primary-foreground), var(--foreground));
   box-shadow: var(--shadow-sm);
-  content: &quot;&quot;;
+  content: "";
   transform: translate(2px, -50%);
   transition: transform 200ms cubic-bezier(0, 0, 0.2, 1);
 }
@@ -710,11 +700,67 @@ textarea.form-control {
 }
 
 .btn:not(.btn-primary, .viz-tile):is(
-    [aria-pressed=&quot;true&quot;],
-    [aria-selected=&quot;true&quot;],
+    [aria-pressed="true"],
+    [aria-selected="true"],
     .is-selected
   ) {
-  borde…3528 tokens truncated…rd { transform: translateX(7px) rotate(-1.7deg); box-shadow: 14px 15px 0 var(--ink); }
+  border-color: var(--primary);
+  color: var(--primary-foreground);
+  background: var(--primary);
+}
+
+.btn.viz-tile:is([aria-pressed="true"], [aria-selected="true"], .is-selected) {
+  border-color: var(--primary);
+  box-shadow: inset 0 0 0 1px var(--primary);
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+#widget > svg {
+  width: 100%;
+}
+
+.text-warning,
+.text-destructive {
+  color: var(--destructive);
+}
+
+html>body{padding:0}</style>
+</head>
+<body>
+<div id="odd-survey-app" class="stage-1" aria-live="polite">
+  <div class="binding" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="issue"><span aria-hidden="true"></span><b id="issueText">VOL. 01 · 普通版</b></div>
+    <div class="observer-wrap" id="observerWrap">
+      <button class="observer" id="observer" type="button" aria-label="可疑的小黑点" aria-expanded="false"><span aria-hidden="true"></span></button>
+      <span class="watch-note" id="watchNote" role="status">别管我。…2440 tokens truncated… 17 / 55%); font-family: Georgia, serif; font-size: 10px; font-style: italic; }
+  #odd-survey-app .folio-mark::before { content: ""; width: 18px; border-top: 1px solid currentColor; }
+  #odd-survey-app .page-corner { position: absolute; right: 0; bottom: 0; width: 48px; height: 48px; background: linear-gradient(135deg, var(--blue) 0 48%, var(--blue-deep) 49% 52%, var(--paper) 53%); filter: drop-shadow(-2px -2px 0 rgb(17 17 17 / 35%)); transform-origin: 100% 100%; animation: odd-page 9s 4s infinite; }
+  #odd-survey-app.stage-2 .observer { transform: translate(-18px, 6px); }
+  #odd-survey-app.stage-3 .observer { transform: translate(-80px, 150px); }
+  #odd-survey-app.stage-4 .observer { transform: translate(-235px, 370px); }
+  #odd-survey-app.stage-5 .observer { transform: translate(-140px, 240px); }
+  #odd-survey-app.stage-6 .observer { transform: translate(-20px, 310px); }
+  #odd-survey-app.stage-7 .observer { transform: translate(-250px, 100px); }
+  #odd-survey-app.stage-8 .observer { transform: translate(-115px, 420px); }
+  #odd-survey-app.stage-9 .observer { transform: translate(-96px, 26px); }
+  #odd-survey-app:is(.stage-3, .stage-4, .stage-5, .stage-6, .stage-7, .stage-8) .cover-title::before { content: attr(data-copy); position: absolute; inset: 2px auto auto 3px; z-index: 0; max-width: 340px; color: var(--blue); opacity: .22; white-space: pre-line; }
+  #odd-survey-app.stage-3 .survey-card { transform: rotate(.6deg); }
+  #odd-survey-app.stage-4 .survey-card { transform: translateX(4px) rotate(-.9deg); box-shadow: 10px 11px 0 var(--ink); }
+  #odd-survey-app.stage-5 .survey-card { transform: translateX(-3px) rotate(.9deg); }
+  #odd-survey-app.stage-6 .survey-card { transform: translateX(5px) rotate(-1.2deg); box-shadow: 12px 13px 0 var(--ink); }
+  #odd-survey-app.stage-7 .survey-card { transform: translateX(-4px) rotate(1.4deg); }
+  #odd-survey-app.stage-8 .survey-card { transform: translateX(7px) rotate(-1.7deg); box-shadow: 14px 15px 0 var(--ink); }
   #odd-survey-app:is(.stage-4, .stage-5, .stage-6, .stage-7, .stage-8) .reassurance { color: var(--blue); font-weight: 800; }
   #odd-survey-app.stage-6 .choice:nth-child(1) { transform: translateX(7px) rotate(.6deg); }
   #odd-survey-app.stage-7 .choice:nth-child(2) { transform: translateX(-6px) rotate(-.8deg); }
@@ -755,48 +801,48 @@ textarea.form-control {
   @media (prefers-reduced-motion: reduce) {
     #odd-survey-app *, #odd-survey-app *::before, #odd-survey-app *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   }
-&lt;/style&gt;
+</style>
 
-&lt;script&gt;
+<script>
   (function () {
-    const root = document.getElementById(&#x27;odd-survey-app&#x27;);
-    const surveyView = document.getElementById(&#x27;surveyView&#x27;);
-    const ending = document.getElementById(&#x27;ending&#x27;);
-    const card = document.getElementById(&#x27;surveyCard&#x27;);
-    const observerWrap = document.getElementById(&#x27;observerWrap&#x27;);
-    const observer = document.getElementById(&#x27;observer&#x27;);
-    const note = document.getElementById(&#x27;watchNote&#x27;);
-    const issueText = document.getElementById(&#x27;issueText&#x27;);
-    const coverTitle = document.getElementById(&#x27;coverTitle&#x27;);
-    const eyebrow = document.getElementById(&#x27;eyebrow&#x27;);
-    const questionTitle = document.getElementById(&#x27;questionTitle&#x27;);
-    const choices = document.getElementById(&#x27;choices&#x27;);
-    const reassurance = document.getElementById(&#x27;reassurance&#x27;);
-    const progressBlock = document.getElementById(&#x27;progressBlock&#x27;);
-    const progressFill = document.getElementById(&#x27;progressFill&#x27;);
-    const progressCount = document.getElementById(&#x27;progressCount&#x27;);
-    const resultText = document.getElementById(&#x27;resultText&#x27;);
-    const restart = document.getElementById(&#x27;restart&#x27;);
+    const root = document.getElementById('odd-survey-app');
+    const surveyView = document.getElementById('surveyView');
+    const ending = document.getElementById('ending');
+    const card = document.getElementById('surveyCard');
+    const observerWrap = document.getElementById('observerWrap');
+    const observer = document.getElementById('observer');
+    const note = document.getElementById('watchNote');
+    const issueText = document.getElementById('issueText');
+    const coverTitle = document.getElementById('coverTitle');
+    const eyebrow = document.getElementById('eyebrow');
+    const questionTitle = document.getElementById('questionTitle');
+    const choices = document.getElementById('choices');
+    const reassurance = document.getElementById('reassurance');
+    const progressBlock = document.getElementById('progressBlock');
+    const progressFill = document.getElementById('progressFill');
+    const progressCount = document.getElementById('progressCount');
+    const resultText = document.getElementById('resultText');
+    const restart = document.getElementById('restart');
 
     const questions = [
-      { eyebrow: &#x27;QUESTION 01&#x27;, question: &#x27;今天过得怎么样？&#x27;, choices: [&#x27;还不错&#x27;, &#x27;一般般&#x27;, &#x27;不想说&#x27;], note: &#x27;收到。没有判断。真的。&#x27; },
-      { eyebrow: &#x27;QUESTION 02&#x27;, question: &#x27;你刚才回答的时候，犹豫了吗？&#x27;, choices: [&#x27;完全没有&#x27;, &#x27;有一点&#x27;, &#x27;你怎么知道&#x27;], note: &#x27;我只是随便问问。继续。&#x27; },
-      { eyebrow: &#x27;QUESTION 03&#x27;, question: &#x27;如果页面里有东西在看你，你会怎么办？&#x27;, choices: [&#x27;假装没发现&#x27;, &#x27;点它一下&#x27;, &#x27;立刻退出&#x27;], note: &#x27;谁在看？我怎么没看见。&#x27; },
-      { eyebrow: &#x27;QUESTION 04&#x27;, question: &#x27;看到“最好别点”的按钮，你通常会怎么做？&#x27;, choices: [&#x27;马上点一下&#x27;, &#x27;坚决不点&#x27;, &#x27;先看看别人点没点&#x27;], note: &#x27;这一题没有正确答案。只有记录。&#x27; },
-      { eyebrow: &#x27;QUESTION 05&#x27;, question: &#x27;如果页面准确说中你现在的心情呢？&#x27;, choices: [&#x27;纯属巧合&#x27;, &#x27;有点厉害&#x27;, &#x27;我会马上关掉&#x27;], note: &#x27;放心，我暂时还没说中。&#x27; },
-      { eyebrow: &#x27;QUESTION 06&#x27;, question: &#x27;你觉得我接下来会做什么？&#x27;, choices: [&#x27;装作正常&#x27;, &#x27;继续胡说&#x27;, &#x27;突然结束&#x27;], note: &#x27;你的预测已加入我的计划。&#x27; },
-      { eyebrow: &#x27;QUESTION 07&#x27;, question: &#x27;现在是不是有点想知道结局？&#x27;, choices: [&#x27;是的&#x27;, &#x27;还好&#x27;, &#x27;我只是随便点点&#x27;], note: &#x27;我就知道你会走到这里。大概。&#x27; },
-      { eyebrow: &#x27;FINAL QUESTION&#x27;, question: &#x27;你相信这真的是最后一题吗？&#x27;, choices: [&#x27;相信&#x27;, &#x27;完全不信&#x27;, &#x27;你最好是&#x27;], note: &#x27;这次确实是。也许。&#x27; }
+      { eyebrow: 'QUESTION 01', question: '今天过得怎么样？', choices: ['还不错', '一般般', '不想说'], note: '收到。没有判断。真的。' },
+      { eyebrow: 'QUESTION 02', question: '你刚才回答的时候，犹豫了吗？', choices: ['完全没有', '有一点', '你怎么知道'], note: '我只是随便问问。继续。' },
+      { eyebrow: 'QUESTION 03', question: '如果页面里有东西在看你，你会怎么办？', choices: ['假装没发现', '点它一下', '立刻退出'], note: '谁在看？我怎么没看见。' },
+      { eyebrow: 'QUESTION 04', question: '看到“最好别点”的按钮，你通常会怎么做？', choices: ['马上点一下', '坚决不点', '先看看别人点没点'], note: '这一题没有正确答案。只有记录。' },
+      { eyebrow: 'QUESTION 05', question: '如果页面准确说中你现在的心情呢？', choices: ['纯属巧合', '有点厉害', '我会马上关掉'], note: '放心，我暂时还没说中。' },
+      { eyebrow: 'QUESTION 06', question: '你觉得我接下来会做什么？', choices: ['装作正常', '继续胡说', '突然结束'], note: '你的预测已加入我的计划。' },
+      { eyebrow: 'QUESTION 07', question: '现在是不是有点想知道结局？', choices: ['是的', '还好', '我只是随便点点'], note: '我就知道你会走到这里。大概。' },
+      { eyebrow: 'FINAL QUESTION', question: '你相信这真的是最后一题吗？', choices: ['相信', '完全不信', '你最好是'], note: '这次确实是。也许。' }
     ];
     const idleNotes = [
-      &#x27;别管我。继续答题。&#x27;,
-      &#x27;你刚才停了 0.8 秒。大概。&#x27;,
-      &#x27;我没有在看你的选择。&#x27;,
-      &#x27;你选按钮的方式很有特点。&#x27;,
-      &#x27;它开始把你的答案串起来了。&#x27;,
-      &#x27;预测未来很简单，只要选项够少。&#x27;,
-      &#x27;只剩两题。这个数字可信。&#x27;,
-      &#x27;最后一题。至少标题是这么写的。&#x27;
+      '别管我。继续答题。',
+      '你刚才停了 0.8 秒。大概。',
+      '我没有在看你的选择。',
+      '你选按钮的方式很有特点。',
+      '它开始把你的答案串起来了。',
+      '预测未来很简单，只要选项够少。',
+      '只剩两题。这个数字可信。',
+      '最后一题。至少标题是这么写的。'
     ];
     let step = 0;
     let answers = [];
@@ -804,65 +850,65 @@ textarea.form-control {
 
     function peek(message) {
       note.textContent = message;
-      observerWrap.classList.add(&#x27;peek&#x27;);
-      observer.setAttribute(&#x27;aria-expanded&#x27;, &#x27;true&#x27;);
+      observerWrap.classList.add('peek');
+      observer.setAttribute('aria-expanded', 'true');
     }
 
     function hidePeek() {
-      observerWrap.classList.remove(&#x27;peek&#x27;);
-      observer.setAttribute(&#x27;aria-expanded&#x27;, &#x27;false&#x27;);
+      observerWrap.classList.remove('peek');
+      observer.setAttribute('aria-expanded', 'false');
     }
 
     function render() {
-      const finished = step &gt;= questions.length;
-      root.className = &#x27;stage-&#x27; + (finished ? 9 : step + 1);
-      issueText.textContent = &#x27;VOL. 01 · &#x27; + (step &gt;= 5 ? &#x27;正在观察&#x27; : step &gt;= 2 ? &#x27;可疑版&#x27; : &#x27;普通版&#x27;);
+      const finished = step >= questions.length;
+      root.className = 'stage-' + (finished ? 9 : step + 1);
+      issueText.textContent = 'VOL. 01 · ' + (step >= 5 ? '正在观察' : step >= 2 ? '可疑版' : '普通版');
 
       if (finished) {
         surveyView.hidden = true;
         ending.hidden = false;
-        resultText.textContent = &#x27;你一开始选择了「&#x27; + answers[0] + &#x27;」，最后又选择了「&#x27; + answers[answers.length - 1] + &#x27;」。看来那个小黑点确实记住了一点。&#x27;;
+        resultText.textContent = '你一开始选择了「' + answers[0] + '」，最后又选择了「' + answers[answers.length - 1] + '」。看来那个小黑点确实记住了一点。';
         return;
       }
 
       surveyView.hidden = false;
       ending.hidden = true;
       const item = questions[step];
-      const title = step &gt;= 2 ? &#x27;一个不太普通的小调查&#x27; : &#x27;一个普通的小调查&#x27;;
+      const title = step >= 2 ? '一个不太普通的小调查' : '一个普通的小调查';
       coverTitle.dataset.copy = title;
-      coverTitle.querySelector(&#x27;span&#x27;).innerHTML = &#x27;一个&#x27; + (step &gt;= 2 ? &#x27;不太&#x27; : &#x27;&#x27;) + &#x27;普通的&lt;br&gt;小调查&#x27;;
+      coverTitle.querySelector('span').innerHTML = '一个' + (step >= 2 ? '不太' : '') + '普通的<br>小调查';
       eyebrow.textContent = item.eyebrow;
       questionTitle.textContent = item.question;
-      reassurance.textContent = step &lt; 2 ? &#x27;认真回答，系统不会判断你。&#x27; : step &lt; 5 ? &#x27;认真回答，系统说它不会判断你。&#x27; : &#x27;认真回答。系统已经不装了。&#x27;;
-      progressFill.style.width = ((step + 1) / questions.length * 100) + &#x27;%&#x27;;
-      progressCount.textContent = (step + 1) + &#x27; / &#x27; + questions.length;
-      progressBlock.setAttribute(&#x27;aria-label&#x27;, &#x27;答题进度 &#x27; + (step + 1) + &#x27; / &#x27; + questions.length);
+      reassurance.textContent = step < 2 ? '认真回答，系统不会判断你。' : step < 5 ? '认真回答，系统说它不会判断你。' : '认真回答。系统已经不装了。';
+      progressFill.style.width = ((step + 1) / questions.length * 100) + '%';
+      progressCount.textContent = (step + 1) + ' / ' + questions.length;
+      progressBlock.setAttribute('aria-label', '答题进度 ' + (step + 1) + ' / ' + questions.length);
       choices.replaceChildren();
 
       item.choices.forEach(function (choice, index) {
-        const button = document.createElement(&#x27;button&#x27;);
-        button.type = &#x27;button&#x27;;
-        button.className = &#x27;choice&#x27; + (step === 2 &amp;&amp; index === 2 ? &#x27; nervous&#x27; : &#x27;&#x27;);
-        const label = document.createElement(&#x27;span&#x27;);
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'choice' + (step === 2 && index === 2 ? ' nervous' : '');
+        const label = document.createElement('span');
         label.textContent = choice;
-        const arrow = document.createElement(&#x27;b&#x27;);
-        arrow.setAttribute(&#x27;aria-hidden&#x27;, &#x27;true&#x27;);
-        arrow.textContent = &#x27;↗&#x27;;
+        const arrow = document.createElement('b');
+        arrow.setAttribute('aria-hidden', 'true');
+        arrow.textContent = '↗';
         button.append(label, arrow);
-        button.addEventListener(&#x27;click&#x27;, function () {
+        button.addEventListener('click', function () {
           if (turning) return;
           turning = true;
-          button.classList.add(&#x27;selected&#x27;);
+          button.classList.add('selected');
           Array.from(choices.children).forEach(function (node) { node.disabled = true; });
           peek(item.note);
           if (navigator.vibrate) navigator.vibrate(18);
           window.setTimeout(function () {
             answers.push(choice);
-            card.classList.add(&#x27;turning&#x27;);
+            card.classList.add('turning');
           }, 180);
           window.setTimeout(function () {
             step += 1;
-            card.classList.remove(&#x27;turning&#x27;);
+            card.classList.remove('turning');
             hidePeek();
             note.textContent = idleNotes[Math.min(step, idleNotes.length - 1)];
             turning = false;
@@ -873,13 +919,13 @@ textarea.form-control {
       });
     }
 
-    observer.addEventListener(&#x27;click&#x27;, function () {
-      if (observerWrap.classList.contains(&#x27;peek&#x27;)) hidePeek();
-      else peek(step &gt;= questions.length ? &#x27;你又点我。确实很有探索精神。&#x27; : idleNotes[Math.min(step, idleNotes.length - 1)]);
+    observer.addEventListener('click', function () {
+      if (observerWrap.classList.contains('peek')) hidePeek();
+      else peek(step >= questions.length ? '你又点我。确实很有探索精神。' : idleNotes[Math.min(step, idleNotes.length - 1)]);
       if (navigator.vibrate) navigator.vibrate(10);
     });
 
-    restart.addEventListener(&#x27;click&#x27;, function () {
+    restart.addEventListener('click', function () {
       step = 0;
       answers = [];
       turning = false;
@@ -890,18 +936,18 @@ textarea.form-control {
 
     render();
   })();
-&lt;/script&gt;
+</script>
 
-&lt;script src=&quot;https://unpkg.com/@floating-ui/core@1.7.3/dist/floating-ui.core.umd.min.js&quot;&gt;&lt;/script&gt;
-&lt;script src=&quot;https://unpkg.com/@floating-ui/dom@1.7.4/dist/floating-ui.dom.umd.min.js&quot;&gt;&lt;/script&gt;
-&lt;script&gt;
-(() =&gt; {
+<script src="https://unpkg.com/@floating-ui/core@1.7.3/dist/floating-ui.core.umd.min.js"></script>
+<script src="https://unpkg.com/@floating-ui/dom@1.7.4/dist/floating-ui.dom.umd.min.js"></script>
+<script>
+(() => {
   if (window.FloatingUIDOM == null) {
     return;
   }
   const { autoUpdate, computePosition, flip, offset, shift, size } =
     window.FloatingUIDOM;
-  const tooltipPlacements = new Set([&quot;top&quot;, &quot;right&quot;, &quot;bottom&quot;, &quot;left&quot;]);
+  const tooltipPlacements = new Set(["top", "right", "bottom", "left"]);
   const tooltipId = `codex-visualization-tooltip-${
     window.crypto?.randomUUID?.() ?? Date.now().toString(36)
   }`;
@@ -916,30 +962,30 @@ textarea.form-control {
   let positionRequest = 0;
   let skipDelayUntil = 0;
 
-  const getTrigger = (target) =&gt;
+  const getTrigger = (target) =>
     target?.nodeType === Node.ELEMENT_NODE
-      ? target.closest(&quot;[data-tooltip]&quot;)
+      ? target.closest("[data-tooltip]")
       : null;
-  const containsTarget = (trigger, target) =&gt;
-    target?.nodeType != null &amp;&amp; trigger.contains(target);
-  const getContent = (trigger) =&gt;
-    trigger.getAttribute(&quot;data-tooltip&quot;)?.trim() ?? &quot;&quot;;
-  const getPlacement = (trigger) =&gt; {
-    const placement = trigger.getAttribute(&quot;data-tooltip-placement&quot;);
-    return tooltipPlacements.has(placement) ? placement : &quot;top&quot;;
+  const containsTarget = (trigger, target) =>
+    target?.nodeType != null && trigger.contains(target);
+  const getContent = (trigger) =>
+    trigger.getAttribute("data-tooltip")?.trim() ?? "";
+  const getPlacement = (trigger) => {
+    const placement = trigger.getAttribute("data-tooltip-placement");
+    return tooltipPlacements.has(placement) ? placement : "top";
   };
-  const getTooltip = () =&gt; {
+  const getTooltip = () => {
     if (tooltip == null) {
-      tooltip = document.createElement(&quot;div&quot;);
+      tooltip = document.createElement("div");
       tooltip.id = tooltipId;
-      tooltip.className = &quot;tooltip&quot;;
-      tooltip.setAttribute(&quot;role&quot;, &quot;tooltip&quot;);
+      tooltip.className = "tooltip";
+      tooltip.setAttribute("role", "tooltip");
     }
     return tooltip;
   };
-  const setDescribedBy = (trigger, described) =&gt; {
+  const setDescribedBy = (trigger, described) => {
     const ids = new Set(
-      (trigger.getAttribute(&quot;aria-describedby&quot;) ?? &quot;&quot;)
+      (trigger.getAttribute("aria-describedby") ?? "")
         .split(/\s+/)
         .filter(Boolean),
     );
@@ -949,19 +995,19 @@ textarea.form-control {
       ids.delete(tooltipId);
     }
     if (ids.size === 0) {
-      trigger.removeAttribute(&quot;aria-describedby&quot;);
+      trigger.removeAttribute("aria-describedby");
     } else {
-      trigger.setAttribute(&quot;aria-describedby&quot;, [...ids].join(&quot; &quot;));
+      trigger.setAttribute("aria-describedby", [...ids].join(" "));
     }
   };
-  const clearOpenTimeout = () =&gt; {
+  const clearOpenTimeout = () => {
     if (openTimeout != null) {
       window.clearTimeout(openTimeout);
       openTimeout = null;
     }
     pendingTrigger = null;
   };
-  const closeTooltip = (activateSkipDelay = true) =&gt; {
+  const closeTooltip = (activateSkipDelay = true) => {
     clearOpenTimeout();
     positionRequest += 1;
     autoUpdateCleanup?.();
@@ -976,7 +1022,7 @@ textarea.form-control {
       skipDelayUntil = Date.now() + skipDelay;
     }
   };
-  const updatePosition = (trigger, floating) =&gt; {
+  const updatePosition = (trigger, floating) => {
     const request = ++positionRequest;
     void computePosition(trigger, floating, {
       middleware: [
@@ -987,34 +1033,34 @@ textarea.form-control {
           padding: tooltipGap,
           apply({ availableHeight, availableWidth, elements }) {
             elements.floating.style.setProperty(
-              &quot;--tooltip-available-width&quot;,
+              "--tooltip-available-width",
               `${Math.max(0, availableWidth)}px`,
             );
             elements.floating.style.setProperty(
-              &quot;--tooltip-available-height&quot;,
+              "--tooltip-available-height",
               `${Math.max(0, availableHeight)}px`,
             );
           },
         }),
       ],
       placement: getPlacement(trigger),
-      strategy: &quot;fixed&quot;,
+      strategy: "fixed",
     })
-      .then(({ x, y }) =&gt; {
+      .then(({ x, y }) => {
         if (activeTrigger !== trigger || request !== positionRequest) {
           return;
         }
         const scale = window.devicePixelRatio || 1;
         floating.style.transform = `translate(${Math.round(x * scale) / scale}px, ${Math.round(y * scale) / scale}px)`;
-        floating.style.visibility = &quot;visible&quot;;
+        floating.style.visibility = "visible";
       })
-      .catch(() =&gt; {
-        if (activeTrigger === trigger &amp;&amp; request === positionRequest) {
+      .catch(() => {
+        if (activeTrigger === trigger && request === positionRequest) {
           closeTooltip(false);
         }
       });
   };
-  const openTooltip = (trigger) =&gt; {
+  const openTooltip = (trigger) => {
     const content = getContent(trigger);
     if (!trigger.isConnected || content.length === 0) {
       return;
@@ -1026,16 +1072,16 @@ textarea.form-control {
     closeTooltip();
     const floating = getTooltip();
     floating.textContent = content;
-    floating.style.visibility = &quot;hidden&quot;;
-    floating.style.transform = &quot;translate(0, 0)&quot;;
+    floating.style.visibility = "hidden";
+    floating.style.transform = "translate(0, 0)";
     document.body.appendChild(floating);
     activeTrigger = trigger;
     setDescribedBy(trigger, true);
-    autoUpdateCleanup = autoUpdate(trigger, floating, () =&gt; {
+    autoUpdateCleanup = autoUpdate(trigger, floating, () => {
       updatePosition(trigger, floating);
     });
   };
-  const requestOpen = (trigger, immediate = false) =&gt; {
+  const requestOpen = (trigger, immediate = false) => {
     if (
       getContent(trigger).length === 0 ||
       activeTrigger === trigger ||
@@ -1046,21 +1092,21 @@ textarea.form-control {
     clearOpenTimeout();
     pendingTrigger = trigger;
     const delay =
-      immediate || activeTrigger != null || Date.now() &lt; skipDelayUntil
+      immediate || activeTrigger != null || Date.now() < skipDelayUntil
         ? 0
         : hoverDelay;
     if (delay === 0) {
       openTooltip(trigger);
       return;
     }
-    openTimeout = window.setTimeout(() =&gt; {
+    openTimeout = window.setTimeout(() => {
       openTimeout = null;
       pendingTrigger = null;
       openTooltip(trigger);
     }, delay);
   };
-  const handlePointerOpen = (event) =&gt; {
-    if (event.pointerType === &quot;touch&quot;) {
+  const handlePointerOpen = (event) => {
+    if (event.pointerType === "touch") {
       return;
     }
     const trigger = getTrigger(event.target);
@@ -1069,7 +1115,7 @@ textarea.form-control {
     }
     requestOpen(trigger);
   };
-  const handleLeave = (event) =&gt; {
+  const handleLeave = (event) => {
     const trigger = getTrigger(event.target);
     if (trigger == null || containsTarget(trigger, event.relatedTarget)) {
       return;
@@ -1078,47 +1124,47 @@ textarea.form-control {
       closeTooltip();
     }
   };
-  const handleFocusIn = (event) =&gt; {
+  const handleFocusIn = (event) => {
     const trigger = getTrigger(event.target);
-    if (trigger?.matches(&quot;:focus-visible&quot;)) {
+    if (trigger?.matches(":focus-visible")) {
       requestOpen(trigger, true);
     }
   };
-  const handleKeyDown = (event) =&gt; {
-    if (event.key === &quot;Escape&quot;) {
+  const handleKeyDown = (event) => {
+    if (event.key === "Escape") {
       closeTooltip();
     }
   };
-  const handleContextMenu = (event) =&gt; {
+  const handleContextMenu = (event) => {
     const trigger = getTrigger(event.target);
     if (activeTrigger === trigger || pendingTrigger === trigger) {
       closeTooltip();
     }
   };
-  const destroy = () =&gt; {
+  const destroy = () => {
     closeTooltip(false);
-    document.removeEventListener(&quot;pointerover&quot;, handlePointerOpen);
-    document.removeEventListener(&quot;pointerout&quot;, handleLeave);
-    document.removeEventListener(&quot;focusin&quot;, handleFocusIn);
-    document.removeEventListener(&quot;focusout&quot;, handleLeave);
-    document.removeEventListener(&quot;keydown&quot;, handleKeyDown);
-    document.removeEventListener(&quot;contextmenu&quot;, handleContextMenu);
+    document.removeEventListener("pointerover", handlePointerOpen);
+    document.removeEventListener("pointerout", handleLeave);
+    document.removeEventListener("focusin", handleFocusIn);
+    document.removeEventListener("focusout", handleLeave);
+    document.removeEventListener("keydown", handleKeyDown);
+    document.removeEventListener("contextmenu", handleContextMenu);
     tooltip = null;
   };
 
-  document.addEventListener(&quot;pointerover&quot;, handlePointerOpen);
-  document.addEventListener(&quot;pointerout&quot;, handleLeave);
-  document.addEventListener(&quot;focusin&quot;, handleFocusIn);
-  document.addEventListener(&quot;focusout&quot;, handleLeave);
-  document.addEventListener(&quot;keydown&quot;, handleKeyDown);
-  document.addEventListener(&quot;contextmenu&quot;, handleContextMenu);
-  window.addEventListener(&quot;pagehide&quot;, destroy, { once: true });
+  document.addEventListener("pointerover", handlePointerOpen);
+  document.addEventListener("pointerout", handleLeave);
+  document.addEventListener("focusin", handleFocusIn);
+  document.addEventListener("focusout", handleLeave);
+  document.addEventListener("keydown", handleKeyDown);
+  document.addEventListener("contextmenu", handleContextMenu);
+  window.addEventListener("pagehide", destroy, { once: true });
 })();
-&lt;/script&gt;
-&lt;script id=&quot;codex-visualization-lucide&quot; async src=&quot;https://unpkg.com/lucide@1.17.0/dist/umd/lucide.js&quot;&gt;&lt;/script&gt;
-&lt;script&gt;
-(() =&gt; {
-  const initialize = () =&gt; {
+</script>
+<script id="codex-visualization-lucide" async src="https://unpkg.com/lucide@1.17.0/dist/umd/lucide.js"></script>
+<script>
+(() => {
+  const initialize = () => {
     globalThis.lucide?.createIcons({ attrs: { width: 16, height: 16 } });
   };
   if (globalThis.lucide != null) {
@@ -1126,14 +1172,11 @@ textarea.form-control {
     return;
   }
   document
-    .getElementById(&quot;codex-visualization-lucide&quot;)
-    ?.addEventListener(&quot;load&quot;, initialize, { once: true });
+    .getElementById("codex-visualization-lucide")
+    ?.addEventListener("load", initialize, { once: true });
 })();
-&lt;/script&gt;
+</script>
 
-&lt;/body&gt;
-&lt;/html&gt;
-"></iframe>
 </body>
 </html>
 
